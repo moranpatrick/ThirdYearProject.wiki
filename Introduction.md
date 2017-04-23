@@ -1,1 +1,16 @@
-# Introduction
+### Welcome to the documentation section for my main third year software development project.
+
+***
+My name is Patrick Moran and I'm currently in my third year studying Software Development at [GMIT](https://www.gmit.ie/), Galway, Ireland. The following pages are the documentation for for my project.
+
+I decided to make a mobile application called DJ Requester for a friend of mine who is a part time DJ. DJ Requester is designed for the DJ to interact with his followers. Users can make bookings, send the DJ messages and even request music that they would like the DJ to play. The DJ can then view messages sent to him in the app along with viewing all the songs that his followers have voted for.
+
+
+### Index
+* [Home](https://github.com/moranpatrick/ThirdYearProject/wiki)
+* [System Requirements](https://github.com/moranpatrick/ThirdYearProject/wiki/System-Requirements)
+* [Technologies Used and Why?](https://github.com/moranpatrick/ThirdYearProject/wiki/Technology-Used-and-Why%3F)
+* [Architecture of the Solution](https://github.com/moranpatrick/ThirdYearProject/wiki/Architecture-Of-The-Solution)
+* [Future Development](https://github.com/moranpatrick/ThirdYearProject/wiki/Future-Development)
+* [Conclusions](https://github.com/moranpatrick/ThirdYearProject/wiki/Conclusions)
+* [References](https://github.com/moranpatrick/ThirdYearProject/wiki/References)
