@@ -1,6 +1,9 @@
-## I've broken this section down into two parts and I've  included screen shots for each feature.
+[](#top)
+## I've broken this section down into three parts. Also Included are screen shots for each feature.
+
 * [User Features](#user)
 * [Admin Features](#admin)
+* [Validation](#valid)
 
 ### User Features<a name = "user"></a>   
 | Login | Register |
@@ -22,7 +25,7 @@
 | The user can send their name and shout out to the DJ | This logs the user out of the application. |
 |![alt text](https://github.com/moranpatrick/ThirdYearProject/blob/master/design-doc-assets/shoutOut.png)| ![alt text](https://github.com/moranpatrick/ThirdYearProject/blob/master/design-doc-assets/profile.png) |
 
-
+[Top](#top)  
 ### Admin Features<a name = "admin"></a>   
 | List of Voted Songs | List of Shout Outs |
 | ------| -------- |
@@ -36,14 +39,22 @@
 |The Admin can delete any shout out or voted for track. | Search through voted for tracks by using a filter. Genre, Artist or title|
 |![alt text](https://github.com/moranpatrick/ThirdYearProject/blob/master/design-doc-assets/adminDelete.PNG)| ![alt text](https://github.com/moranpatrick/ThirdYearProject/blob/master/design-doc-assets/adminFilter.PNG) |
 
-### Validation
+[Top](#top)  
+
+### Validation<a name = "valid"></a>   
 All forms in this application have validation, certain restrictions are in place in order to process the form.
 ###### Validation Restrictions
 * Valid Email 
 * Minimum Password length
 * Passwords must Match 
-* Input must be required
+* Some input must be required
+* Max number of characters for shout out name and message
 
+| Validation Example |
+| ------------------ |
+| ![alt text](https://github.com/moranpatrick/ThirdYearProject/blob/master/design-doc-assets/valid.PNG) |
+
+[Top](#top)  
 ### Index
 * [Introduction](https://github.com/moranpatrick/ThirdYearProject/wiki/Introduction)
 * [System Requirements](https://github.com/moranpatrick/ThirdYearProject/wiki/System-Requirements)
