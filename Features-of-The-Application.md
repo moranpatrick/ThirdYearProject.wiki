@@ -36,8 +36,15 @@
 |The Admin can delete any shout out or voted for track. | Search through voted for tracks by using a filter. Genre, Artist or title|
 |![alt text](https://github.com/moranpatrick/ThirdYearProject/blob/master/design-doc-assets/adminDelete.PNG)| ![alt text](https://github.com/moranpatrick/ThirdYearProject/blob/master/design-doc-assets/adminFilter.PNG) |
 
-### Other 
+### Validation
+All forms in this application have validation, certain restrictions are in place in order to process the form.
+###### Validation Restrictions
+* Valid Email 
+* Minimum Password length
+* Passwords must Match 
+* Input must be required
 
+### Index
 * [Introduction](https://github.com/moranpatrick/ThirdYearProject/wiki/Introduction)
 * [System Requirements](https://github.com/moranpatrick/ThirdYearProject/wiki/System-Requirements)
 * [Technologies Used and Why?](https://github.com/moranpatrick/ThirdYearProject/wiki/Technology-Used-and-Why%3F)
