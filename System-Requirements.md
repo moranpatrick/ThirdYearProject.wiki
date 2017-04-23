@@ -24,6 +24,7 @@ This creates a new side-menu template ionic application. To run this application
 More information can be found [here](http://ionicframework.com/docs/v1/getting-started/).
 
 * [Introduction](https://github.com/moranpatrick/ThirdYearProject/wiki/Introduction)
+* [Features Of The Solution](https://github.com/moranpatrick/ThirdYearProject/wiki/Features-of-The-Application)
 * [Technologies Used and Why?](https://github.com/moranpatrick/ThirdYearProject/wiki/Technology-Used-and-Why%3F)
 * [Architecture of the Solution](https://github.com/moranpatrick/ThirdYearProject/wiki/Architecture-Of-The-Solution)
 * [Future Development](https://github.com/moranpatrick/ThirdYearProject/wiki/Future-Development)
