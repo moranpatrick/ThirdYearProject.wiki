@@ -18,7 +18,7 @@ To start an ionic project navigate to the directory you wish to use then enter t
 > ionic start my-app side-menu
 
 This creates a new side-menu template ionic application. To run this application in your browser enter: 
-> cd my-app
+> cd my-app  
 > ionic serve
 
 More information can be found [here](http://ionicframework.com/docs/v1/getting-started/).
