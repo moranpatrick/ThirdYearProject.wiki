@@ -7,6 +7,7 @@
 | ------| -------- |
 | This page logs the user into the application.  | This page registers a new user. |
 |![alt text](https://github.com/moranpatrick/ThirdYearProject/blob/master/design-doc-assets/login.png)| ![alt text](https://github.com/moranpatrick/ThirdYearProject/blob/master/design-doc-assets/register.png) |
+
 <br />
 
 | Vote For Track | Booking Enquiry |
