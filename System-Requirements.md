@@ -22,3 +22,10 @@ This creates a new side-menu template ionic application. To run this application
 > ionic serve
 
 More information can be found [here](http://ionicframework.com/docs/v1/getting-started/).
+
+* [Introduction](https://github.com/moranpatrick/ThirdYearProject/wiki/Introduction)
+* [Technologies Used and Why?](https://github.com/moranpatrick/ThirdYearProject/wiki/Technology-Used-and-Why%3F)
+* [Architecture of the Solution](https://github.com/moranpatrick/ThirdYearProject/wiki/Architecture-Of-The-Solution)
+* [Future Development](https://github.com/moranpatrick/ThirdYearProject/wiki/Future-Development)
+* [Conclusions](https://github.com/moranpatrick/ThirdYearProject/wiki/Conclusions)
+* [References](https://github.com/moranpatrick/ThirdYearProject/wiki/References)
