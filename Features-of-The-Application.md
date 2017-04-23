@@ -1,6 +1,8 @@
-## I've broken this section down into two parts, User Features and Admin Features. I've also included screenshots of the applications features.
+## I've broken this section down into two parts and I've  included screen shots for each feature.
+* [User Features](#user)
+* [Admin Features](#admin)
 
-### User Features
+### User Features<a name = "user"></a>   
 | Login | Register |
 | ------| -------- |
 | This page logs the user into the application.  | This page registers a new user. |
@@ -9,27 +11,30 @@
 
 | Vote For Track | Booking Enquiry |
 | ------| -------- |
-| The User can select any song to vote for.  | The User can fill out a form and an email will be automatically sent to the DJ with their details. |
-|![alt text]()| ![alt text]() |
+| The User can select any song to vote for.  | User fills out a form and an email will be automatically sent to the DJ|
+|![alt text](https://github.com/moranpatrick/ThirdYearProject/blob/master/design-doc-assets/vote.png)| ![alt text](https://github.com/moranpatrick/ThirdYearProject/blob/master/design-doc-assets/booking.png) |
 
 <br />
 
 | Send Shout Out | Logout |
 | ------| -------- |
-| The user can send a message to the dj, this could be a shout out to someone or a birthday message while the DJ is playing.  | This logs the user out of the application. |
-|![alt text]()| ![alt text]() |
+| The user can send their name and shout out to the DJ | This logs the user out of the application. |
+|![alt text](https://github.com/moranpatrick/ThirdYearProject/blob/master/design-doc-assets/shoutOut.png)| ![alt text](https://github.com/moranpatrick/ThirdYearProject/blob/master/design-doc-assets/profile.png) |
+
+
+### Admin Features<a name = "admin"></a>   
+| List of Voted Songs | List of Shout Outs |
+| ------| -------- |
+| View a list of voted songs in order from newest to oldest. | View a list of shout outs in order from newest to oldest. |
+|![alt text](https://github.com/moranpatrick/ThirdYearProject/blob/master/design-doc-assets/adminVote.png)| ![alt text](https://github.com/moranpatrick/ThirdYearProject/blob/master/design-doc-assets/adminShout.png) |
+
+<br />
+
+| Delete | Filter|
+| ------| -------- |
+|The Admin can delete any shout out or voted for track. | Search through voted for tracks by using a filter. Genre, Artist or title|
+|![alt text](https://github.com/moranpatrick/ThirdYearProject/blob/master/design-doc-assets/adminDelete.PNG)| ![alt text](https://github.com/moranpatrick/ThirdYearProject/blob/master/design-doc-assets/adminFilter.PNG) |
 
 
 
-
-
-
-### Admin Features
-* View List of voted songs
-  * The Admin can view a list of voted for songs in order from newest to oldest.
-* View List if shout outs from user
-  * The Admin can view a list of shout outs in order from newest to oldest.
-* Delete requested songs and shout outs
-  * The Admin can delete any shout out or voted for track.
-* Filter voted for songs by genre, artist name or title.
-  * The Admin Can search through voted for tracks. This is achieved using a filter. Results can be filtered by genre, Artist name or track title.
+ 
