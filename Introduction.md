@@ -12,7 +12,7 @@ The application can be downloaded from my github project page [here]().
 ### Index
 * [System Requirements](https://github.com/moranpatrick/ThirdYearProject/wiki/System-Requirements)
 * [Features Of The Solution](https://github.com/moranpatrick/ThirdYearProject/wiki/Features-of-The-Application)
-* [Technologies Used and Why?](https://github.com/moranpatrick/ThirdYearProject/wiki/Technology-Used-and-Why%3F)
+* [Technologies Used and Why?](https://github.com/moranpatrick/ThirdYearProject/wiki/Technologies-Used)
 * [Architecture of the Solution](https://github.com/moranpatrick/ThirdYearProject/wiki/Architecture-Of-The-Solution)
 * [Future Development](https://github.com/moranpatrick/ThirdYearProject/wiki/Future-Development)
 * [Conclusions](https://github.com/moranpatrick/ThirdYearProject/wiki/Conclusions)
