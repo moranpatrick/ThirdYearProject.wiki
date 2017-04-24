@@ -98,7 +98,7 @@ echo $x + $y;
 [Top](#top)  
 ### MySQL Database<a name="database"></a>
 I chose to use MySQL for my database in my project. MySQL is a standard language of choice for all modern database systems. I'm currently learning a lot about relational databases in my Database Management Module so it made sense to use it in my project. 
-My database is hosted on an AWS(Amazon Web Service) account. This was free to set up and I was also using this service in another third year module, Database Management.
+My database is hosted on an AWS(Amazon Web Service) account AND I'm using [WAMP](http://www.wampserver.com/en/). This was free to set up and I was also using this service in another third year module, Database Management. 
 
 #### Database Structure
 The database is called dj and it has seven tables.
