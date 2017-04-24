@@ -10,6 +10,7 @@ In order to use the application, the user must sign up and then log in. Once log
 The application can be downloaded from my github project page [here]().
 
 ### Index
+* [Home](https://github.com/moranpatrick/ThirdYearProject/wiki)
 * [System Requirements](https://github.com/moranpatrick/ThirdYearProject/wiki/System-Requirements)
 * [Features Of The Solution](https://github.com/moranpatrick/ThirdYearProject/wiki/Features-of-The-Application)
 * [Technologies Used and Why?](https://github.com/moranpatrick/ThirdYearProject/wiki/Technologies-Used)
