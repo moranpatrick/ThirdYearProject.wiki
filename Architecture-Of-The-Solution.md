@@ -1,11 +1,10 @@
+[](#top)
+# [Ionic Architecture](#arch)
+# [PHP Scripts](#php)
+# [MySQL Database](#database)
 
-### An Ionic application is broken down into four pieces.<a name = "ionic"></a>
-* Views
-* Controllers
-* Services/Factories
-* App Configuration
-
-
+## Ionic Architecture<a name = "arch"></a>
+An Ionic application is broken down into four pieces.
 ### 1. Views
 Views refer to html templates and are usually stored in the templates folder of your application. The view is where the markup of your page lives.
 
@@ -83,8 +82,8 @@ An small snippet of my App Configuration file
     }
   })
 ```
- 
-### PHP Scripts
+[Top](#top)  
+### PHP Scripts<a name = "php"></a>
 PHP is a server side scripting language used to dynamically build web pages. I use php scripts on my server to query the mySQL database. These scripts handle reading, writing and updating the database.
 
 An example of a php script file.
@@ -96,12 +95,12 @@ $y = 6;
 echo $x + $y;
 ?> 
 ```
-
-### MySQL Database
+[Top](#top)  
+### MySQL Database<a name="database"></a>
 I chose to use MySQL for my database in my project. MySQL is a standard language of choice for all modern database systems. I'm currently learning a lot about relational databases in my Database Management Module so it made sense to use it in my project. 
 My database is hosted on an AWS(Amazon Web Service) account. This was free to set up and I was also using this service in another third year module, Database Management.
 
-#### Database Structure<a name="database"></a>
+#### Database Structure
 The database is called dj and it has seven tables.
 
 ![alt text](http://52.25.228.105/doc-art/showTables.png)
@@ -132,6 +131,8 @@ This table stores the song requests voted by the user
   * artist varchar[50]
   * title varchar[50]
   * genre varchar[20]
+
+[Top](#top)  
 
 ### Index
 * [Home](https://github.com/moranpatrick/ThirdYearProject/wiki)
