@@ -25,6 +25,13 @@
 | The user can send their name and shout out to the DJ | This logs the user out of the application. |
 |![alt text](https://github.com/moranpatrick/ThirdYearProject/blob/master/design-doc-assets/shoutOut.png)| ![alt text](https://github.com/moranpatrick/ThirdYearProject/blob/master/design-doc-assets/profile.png) |
 
+#### Automatic Sent Email
+When the user enquirers about booking the DJ, they fill out a form and an email is automatically sent to the DJ. I achieved this using [PHP Mailer](https://github.com/PHPMailer/PHPMailer). PHP has a mail() function but I was unable to use this as I'm running wamp on localhost on my server.
+
+| Send Email In App | View Email Recieved |
+| ------| -------- |
+|![alt text]()  | ![alt text]()  |
+
 [Top](#top)  
 ### Admin Features<a name = "admin"></a>   
 | List of Voted Songs | List of Shout Outs |
