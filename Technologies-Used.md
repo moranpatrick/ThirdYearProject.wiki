@@ -33,10 +33,13 @@ Node.js is a server side platform built on Google Chrome's JavaScript Engine. No
 Apache Cordova is an open source mobile development framework. It allows you to use standard web technologies such as HTML 5, CSS3, and JavaScript for cross-platform development, avoiding each mobile platforms native development language. Apache Cordova is used by mobile app developers to extend their application across more than one platform.
 
 ### Index
+* [Home](https://github.com/moranpatrick/ThirdYearProject/wiki)
 * [Introduction](https://github.com/moranpatrick/ThirdYearProject/wiki/Introduction)
 * [System Requirements](https://github.com/moranpatrick/ThirdYearProject/wiki/System-Requirements)
 * [Features Of The Solution](https://github.com/moranpatrick/ThirdYearProject/wiki/Features-of-The-Application)
 * [Architecture of the Solution](https://github.com/moranpatrick/ThirdYearProject/wiki/Architecture-Of-The-Solution)
+* [Design Methodology](https://github.com/moranpatrick/ThirdYearProject/wiki/Design-Methodology)
 * [Future Development](https://github.com/moranpatrick/ThirdYearProject/wiki/Future-Development)
+* [Known Bugs](https://github.com/moranpatrick/ThirdYearProject/wiki/Known-Bugs)
 * [Conclusions](https://github.com/moranpatrick/ThirdYearProject/wiki/Conclusions)
 * [References](https://github.com/moranpatrick/ThirdYearProject/wiki/References)
