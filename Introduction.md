@@ -7,7 +7,7 @@ I decided to make a mobile application called DJ Requester for a friend of mine 
 
 In order to use the application, the user must sign up and then log in. Once logged in, the user then has access to the applications features. The application is simple to use with easy navigation. 
 
-The application can be downloaded from my github project page [here]().
+The application can be downloaded from my github project page [here](https://github.com/moranpatrick/ThirdYearProject/blob/master/djRequester.apk).
 
 ### Index
 * [Home](https://github.com/moranpatrick/ThirdYearProject/wiki)
