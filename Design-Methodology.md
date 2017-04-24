@@ -12,3 +12,15 @@ To help design this app I sat down with my friend, the DJ, and we drew up a list
   * By Email - This opens the devices default email client, populated and ready to email the DJ.
 
 After that I decided on Ionic and Angular v1, php and MySQL as my main components for building this application.
+
+### Index
+* [Home](https://github.com/moranpatrick/ThirdYearProject/wiki)
+* [Introduction](https://github.com/moranpatrick/ThirdYearProject/wiki/Introduction)
+* [System Requirements](https://github.com/moranpatrick/ThirdYearProject/wiki/System-Requirements)
+* [Features Of The Solution](https://github.com/moranpatrick/ThirdYearProject/wiki/Features-of-The-Application)
+* [Technologies Used and Why?](https://github.com/moranpatrick/ThirdYearProject/wiki/Technologies-Used)
+* [Architecture of the Solution](https://github.com/moranpatrick/ThirdYearProject/wiki/Architecture-Of-The-Solution)
+* [Future Development](https://github.com/moranpatrick/ThirdYearProject/wiki/Future-Development)
+* [Known Bugs](https://github.com/moranpatrick/ThirdYearProject/wiki/Known-Bugs)
+* [Conclusions](https://github.com/moranpatrick/ThirdYearProject/wiki/Conclusions)
+* [References](https://github.com/moranpatrick/ThirdYearProject/wiki/References)
