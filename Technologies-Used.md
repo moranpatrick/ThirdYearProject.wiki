@@ -15,7 +15,7 @@ AngularJS is a JavaScript framework made by Google for building complex client s
 PHP is a server side scripting language that allows you to build dynamic web pages. When a browser requests a PHP page the PHP script is executed on the web server and the resulting HTML is displayed to the user. When my application requests a PHP script a mySQL database is queried and a response is returned to the application.
 
 #### Project Overview
-![alt text](https://www.joshmorony.com/wp-content/uploads/2016/07/multiuser-php-mysql.png)
+![alt text](https://github.com/moranpatrick/ThirdYearProject/blob/master/design-doc-assets/overview.jpg)
 
 
 ![alt text](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Database-mysql.svg/339px-Database-mysql.svg.png)
