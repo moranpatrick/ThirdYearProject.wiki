@@ -58,7 +58,7 @@ All forms in this application have validation, certain restrictions are in place
 ### Index
 * [Introduction](https://github.com/moranpatrick/ThirdYearProject/wiki/Introduction)
 * [System Requirements](https://github.com/moranpatrick/ThirdYearProject/wiki/System-Requirements)
-* [Technologies Used and Why?](https://github.com/moranpatrick/ThirdYearProject/wiki/Technology-Used-and-Why%3F)
+* [Technologies Used and Why?](https://github.com/moranpatrick/ThirdYearProject/wiki/Technologies-Used)
 * [Architecture of the Solution](https://github.com/moranpatrick/ThirdYearProject/wiki/Architecture-Of-The-Solution)
 * [Future Development](https://github.com/moranpatrick/ThirdYearProject/wiki/Future-Development)
 * [Conclusions](https://github.com/moranpatrick/ThirdYearProject/wiki/Conclusions)
