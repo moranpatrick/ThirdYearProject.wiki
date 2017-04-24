@@ -1,7 +1,7 @@
 # Third Year Project Documentation 
-## Design Document Index
+## by Patrick Moran G00179039
 
-
+### Design Document Index
 * [Introduction](https://github.com/moranpatrick/ThirdYearProject/wiki/Introduction)
 * [System Requirements](https://github.com/moranpatrick/ThirdYearProject/wiki/System-Requirements)
 * [Features Of The Solution](https://github.com/moranpatrick/ThirdYearProject/wiki/Features-of-The-Application)
