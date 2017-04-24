@@ -1,3 +1,21 @@
+## Project References
+* GitHub Similar Style ionic php mysql Application  
+https://github.com/arjunsk/Ionic-Shopping-Cart
+* Email Composer with Attachments Plugin   
+https://github.com/jcjee/email-composer
+* Form validation  
+https://dzone.com/articles/angularjs-form-validation-in-your-ionic-framework
+* Phpmailer  
+https://github.com/PHPMailer/PHPMailer
+* Http service  
+https://scotch.io/tutorials/node-and-angular-to-do-app-controllers-and-services
+* CSS input error  
+http://codepen.io/mhartington/pen/emxNda
+* check password validation directive 
+http://stackoverflow.com/questions/14012239/password-check-directive-in-angularjs#answer-14012512
+* Format mysql timestamp to angular date  
+http://stackoverflow.com/questions/20709910/unable-to-format-default-mysql-datetime#answer-20710074
+
 ## Documentation References
 * Ionic  
 https://www.google.ie/webhp?sourceid=chrome-instant&rlz=1C1CHBF_enIE709IE709&ion=1&espv=2&ie=UTF-8#q=ionic+v1+framework+overview
