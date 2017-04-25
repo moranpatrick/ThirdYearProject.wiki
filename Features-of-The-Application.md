@@ -30,7 +30,7 @@ When the user enquirers about booking the DJ, they fill out a form and an email 
 
 | Send Email In App | View Email Recieved |
 | ------| -------- |
-|![alt text]()  | ![alt text]()  |
+|![alt text](https://github.com/moranpatrick/ThirdYearProject/blob/master/design-doc-assets/booking_email.png)  | ![alt text](https://github.com/moranpatrick/ThirdYearProject/blob/master/design-doc-assets/email.png)  |
 
 [Top](#top)  
 ### Admin Features<a name = "admin"></a>   
